@@ -12,6 +12,6 @@ SOLID Principle
 - Single Resposibility Principle (Done)
 - Open Close Principle (Done)
 - Liskov Substitution Principle (Done)
-- Interface Segregation Principle 
-- Dependency Inversion Principle 
+- Interface Segregation Principle (Done)
+- Dependency Inversion Principle (Done)
 
