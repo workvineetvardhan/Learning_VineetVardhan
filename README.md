@@ -20,6 +20,13 @@ Date: 15/12/2026
 - Interface Segregation Principle (Done)
 - Dependency Inversion Principle (Done)
 
-- OOPS Concepts With code 
+- OOPS Concepts With code
+- Static and Final 
+ 
 
+Date: 16/12/2026
+- Project Disccusion and Exception Handling 
+
+Date : 17/12/2026
+- 
 
