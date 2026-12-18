@@ -1,7 +1,5 @@
 package OOPS;
 
-// File: StockExceptionDemo.java
-
 // 1. Custom Checked Exception
 // Extending 'Exception' makes it a CHECKED exception:
 // the compiler forces callers to either handle it with try-catch or declare 'throws'.

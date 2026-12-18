@@ -1,7 +1,4 @@
-# Java OOP, SOLID, Constructors, Keywords & Exception Handling — Practice Questions
-
-A curated list of **50 short interview/practice questions** (10 per topic), progressing from **Basic (1–3)** → **Intermediate (4–7)** → **Hard (8–10)**.
-
+# Java OOP, SOLID, Constructors, Keywords & Exception Handling — Practice Questions.
 ---
 
 ## 1. SOLID Principles

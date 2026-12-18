@@ -1,4 +1,4 @@
-// File: ThisAndSuperDemo.java
+
 
 // Parent class representing any basic tradable stock
 class BaseStock {
