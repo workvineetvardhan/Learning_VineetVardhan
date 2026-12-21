@@ -1,4 +1,4 @@
-package OOPS;
+package oops;
 
 public class classUseCase {
     public static  void main(String arg[]){

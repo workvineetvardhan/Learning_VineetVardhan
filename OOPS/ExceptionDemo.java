@@ -1,4 +1,4 @@
-package OOPS;
+package oops;
 
 // 1. Custom Checked Exception
 // Extending 'Exception' makes it a CHECKED exception:

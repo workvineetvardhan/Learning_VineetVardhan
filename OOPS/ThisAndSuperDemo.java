@@ -1,3 +1,4 @@
+package oops;
 
 
 // Parent class representing any basic tradable stock

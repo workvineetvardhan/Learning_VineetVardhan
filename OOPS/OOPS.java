@@ -1,4 +1,4 @@
-package OOPS;
+package oops;
 
 public class OOPS {
     public static void main(String arg[]){
