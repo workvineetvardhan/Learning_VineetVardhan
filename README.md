@@ -6,14 +6,11 @@ Week's Target
 - OOPS + Constructor + this/super key + static + Custom exeptions 
 
 
-
 Date: 14/12/2026
 SOLID Principle 
 - Single Resposibility Principle (Done)
 - Open Close Principle (Done)
 - Liskov Substitution Principle (Done)
-
-
 
 Date: 15/12/2026
 
@@ -32,4 +29,22 @@ Date : 17/12/2026
 
 Date: 18/12/2026 
 - Abstraction 
+
+
+
+
+
+
+
+Date 21/12/2026 to 24/12/2026 
+Target: Collection and Java 8 
+
+Date: 21/12/2026
+
+Collections
+Custom Comparator 
+List->ArrayList,LinkedList
+Set->HashSet,TreeSet
+
+
 
