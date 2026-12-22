@@ -42,9 +42,13 @@ Target: Collection and Java 8
 Date: 21/12/2026
 
 Collections
-Custom Comparator 
-List->ArrayList,LinkedList
-Set->HashSet,TreeSet
+- Custom Comparator 
+- List->ArrayList,LinkedList
+- Set->HashSet,TreeSet
 
+Date: 22/12/2026
+
+- Priority Queue 
+- Map 
 
 
