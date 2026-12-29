@@ -2,7 +2,7 @@ package collection;
 import java.util.*;
 
 /*
-Default 16 capacity 
+Default 16 bucket capacity 
 75% load factor and then 2X Growth Factor 
 
 Methods 
